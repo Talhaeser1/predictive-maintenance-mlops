@@ -12,3 +12,6 @@ __pycache__/
 
 # Gizli bilgiler (şifreler, API anahtarları)
 .env
+mlflow.db
+mlartifacts/
+mlruns/
